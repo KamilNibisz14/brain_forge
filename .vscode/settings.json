@@ -1,0 +1,10 @@
+{
+  "dart.lineLength": 120,
+  "editor.formatOnSave": true,
+  "dart.flutterSdkPath": ".fvm/versions/3.35.4",
+  "files.exclude": {
+    "**/*.freezed.dart": true,
+    "**/*.g.dart": true,
+    "**/*.config.dart": true
+  }
+}

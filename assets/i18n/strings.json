@@ -1,0 +1,20 @@
+{
+  "common": {
+    "init": "init"
+  },
+  "errors": {
+    "failedToGetHomePage": "Failed to get home page",
+    "failedToGetCharacter": "Failed to get character"
+  },
+  "home": {
+    "search": "Search"
+  },
+  "character": {
+    "name": "Name",
+    "status": "Status",
+    "species": "Species",
+    "type": "Type",
+    "gender": "Gender",
+    "created": "Created"
+  }
+}
