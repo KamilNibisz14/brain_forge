@@ -7,14 +7,11 @@ import 'package:injectable/injectable.dart';
 
 @module
 abstract class AppModules {
-
   @lazySingleton
   Dio get dio => buildDio(ApiConstants.baseClientOptions);
 
-
   @lazySingleton
   ApiClient get apiClient => ApiClient(dio);
-
 }
 
 Dio buildDio(BaseOptions options) {
@@ -26,6 +23,5 @@ Dio buildDio(BaseOptions options) {
       LogInterceptor(logPrint: (o) {}, responseBody: true, requestHeader: false, responseHeader: false),
     ]);
 }
-
 
 Dio _buildBaseDio() => Dio();
